@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "chalol78"
+      "password": "VRSanjiIsGay"
     },
     "anti-afk": {
       "enabled": true,
@@ -28,7 +28,7 @@
     },
     "chat-messages": {
       "enabled": false,
-      "repeat": true,
+      "repeat": false,
       "repeat-delay": 120,
       "messages": [
         "Control VR Sanji"
@@ -40,7 +40,7 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
-    "enabled": true,
+    "enabled": false,
     "circle-walk": {
       "enabled": true,
       "radius": 4,
@@ -72,14 +72,14 @@
   },
   "discord": {
     "enabled": false,
-   "webhookUrl": "",
+   "webhookUrl": "https://discord.com/api/webhooks/1493085550058537071/pRdjJXkpwvcFloxfX5A0W21idmR1dTahPVnlp4MfegalagId_IWvNeZN3DWe4FOji8mo",
     "events": {
       "connect": true,
-      "disconnect": true,
+      "disconnect": false,
       "chat": false
     }
   },
   "chat": {
-    "respond": true
+    "respond": false
   }
 }
