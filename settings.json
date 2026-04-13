@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "Mary Geoise AFK Bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "MaryGeoiseAFKBot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "7L_SMP_is_real.aternos.me",
-    "port": 62213,
-    "version": "",
+    "ip": "StrawHats-7KON.aternos.me",
+    "port": 43676,
+    "version": "1.12.11",
     "try-creative": false
   },
   "position": {
@@ -27,13 +27,11 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
+      "enabled": false,
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "Control VR Sanji"
       ]
     },
     "chat-log": true,
@@ -73,8 +71,8 @@
     "place-night": false
   },
   "discord": {
-    "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "enabled": true,
+   "webhookUrl": "https://discord.com/api/webhooks/1493085550058537071/pRdjJXkpwvcFloxfX5A0W21idmR1dTahPVnlp4MfegalagId_IWvNeZN3DWe4FOji8mo",
     "events": {
       "connect": true,
       "disconnect": true,
