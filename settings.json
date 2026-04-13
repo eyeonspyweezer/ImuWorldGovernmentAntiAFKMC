@@ -71,8 +71,8 @@
     "place-night": false
   },
   "discord": {
-    "enabled": true,
-   "webhookUrl": "https://discord.com/api/webhooks/1493085550058537071/pRdjJXkpwvcFloxfX5A0W21idmR1dTahPVnlp4MfegalagId_IWvNeZN3DWe4FOji8mo",
+    "enabled": false,
+   "webhookUrl": "",
     "events": {
       "connect": true,
       "disconnect": true,
